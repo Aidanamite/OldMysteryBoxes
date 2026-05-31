@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34607.119
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OldMysteryBoxes", "OldMysteryBoxes\OldMysteryBoxes.csproj", "{4854EF6E-8079-4D3F-ACA1-566777320FBA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4854EF6E-8079-4D3F-ACA1-566777320FBA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4854EF6E-8079-4D3F-ACA1-566777320FBA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4854EF6E-8079-4D3F-ACA1-566777320FBA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4854EF6E-8079-4D3F-ACA1-566777320FBA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D55A664E-C8BA-4D90-84B9-F4A8C9651774}
+	EndGlobalSection
+EndGlobal
